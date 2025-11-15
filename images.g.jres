@@ -1,0 +1,42 @@
+{
+    "image1": {
+        "data": "hwQJAAoAAAAiIgIiIgAAAAAAAiIiAAAAAN0iIgAAAACA0o3YCAAAAADdjdiIAAAAgNKN2AgAAAAA3SIiAAAAAAAAAiIiAAAAIiICIiIAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image2": {
+        "data": "hwQJAAoAAACIAACIiAAAAAAIiIiIAAAAUFKIAAAAAAAgUiVSAgAAAFVVJVIiAAAAIFIlUgIAAABQUogAAAAAAAAIiIiIAAAAiAAAiIgAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "image3": {
+        "data": "hwQPABAAAAAAAABgAAAAAAAAAGAGAAAAAAAAZmZmAAAABmBmZmYGAABmYGYAYGYAAERWVQUAYAZgRFZVRQQAZgBmZlUFAAAAYERWVUUEAGYARFZVBQBgBgBmYGYAYGYAAAZgZmZmBgAAAABmZmYAAAAAAGAGAAAAAAAAYAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage1"
+    },
+    "image4": {
+        "data": "hwQPABAAAAAAAABgAGZmBgAAAGBmRkRmAAAAZkZkRGYABgBmZmZmBgBmYGZmAAAAAERWVQUAAABmRFZVRQQAAABmZlUFAAAAZkRWVUUEAAAARFZVBQAAAABmYGYGAAAAAAYAZmZmZgYAAABmRmREZgAAAGBmRkRmAAAAYABmZgY=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage2"
+    },
+    "image5": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage3"
+    },
+    "image6": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage4"
+    },
+    "image7": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage5"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
